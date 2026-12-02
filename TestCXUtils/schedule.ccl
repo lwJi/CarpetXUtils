@@ -3,6 +3,10 @@
 STORAGE: chi
 STORAGE: dchi
 STORAGE: ddchi
+STORAGE: chi_diss
+STORAGE: dchi_error
+STORAGE: ddchi_error
+STORAGE: chi_diss_error
 
 SCHEDULE TestCXUtils_SetError AT postinitial
 {
